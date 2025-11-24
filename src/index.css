@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --margin: 30px;
+}
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* custom component css */
+@layer components {
+  .login_bt {
+    @apply bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded;
+  }
+}
+
+@layer components {
+  .button {
+    @apply bg-primaryBg text-white py-2 px-4 rounded-md block max-w-max hover:bg-opacity-80;
+  }
+}
+
+/* custom component css */
+@layer components {
+  .warning {
+    @apply bg-yellow-700 bg-opacity-20 text-yellow-700 flex justify-center items-center py-2 px-4 rounded mb-3 w-full border border-yellow-700;
+  }
+  .success {
+    @apply bg-green-700 bg-opacity-20 text-green-700 flex justify-center items-center py-2 px-4 rounded mb-3 w-full border border-green-700;
+  }
+  .error {
+    @apply bg-red-800 bg-opacity-20 text-red-800 flex justify-center items-center py-2 px-4 rounded mb-3 w-full border border-red-700;
+  }
+}

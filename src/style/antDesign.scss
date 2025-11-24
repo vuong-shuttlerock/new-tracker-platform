@@ -1,0 +1,196 @@
+@use 'consts' as consts;
+.select .ant-select{
+    width: 100%;
+    margin-bottom: 12px;
+}
+
+.ant-picker{
+    width: 100%;
+}
+.ant-picker-ok button{
+    background-color: #40a9ff !important;
+}
+.ant-empty-description{
+    content: "custom" !important;
+}
+//ant form
+.ant-select-selection-item{
+    text-align: start;
+}
+.ant-select-selection-placeholder{
+    text-align: start;
+}
+
+.ant-btn{
+    height: unset !important;
+}
+
+
+.ant-form-item-explain-error{
+    text-align: start;
+}
+.ant-pagination-item-link{
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+}
+.ant-table-tbody > tr > td{
+  // background-color: #fff !important; 
+}
+.ant-table-ping-right:not(.ant-table-has-fix-right) .ant-table-container::after{
+    box-shadow: none !important;
+}
+
+.ant-table-content {
+    td:first-child, th:first-child{
+        padding-left: 30px !important;
+        width: 60px;
+    }
+    td:last-child, th:last-child{
+        padding-right: 30px !important;
+        width: 60px;
+    }
+  }
+
+
+/////log ant form
+
+.ant-space-align-baseline:first-child{
+  .ant-form-item{
+    margin-bottom: 10px;
+  }
+}
+.ant-space-item{
+  width: 100%;
+  
+}
+.ant-log-form{
+  .ant-row{
+    display: block;
+  }
+}
+
+@media (min-width: 768px) {
+
+  .ant-space-align-baseline:first-child{
+    .ant-space-item{
+      
+      
+    }
+    .ant-form-item{
+      margin-bottom: 24px ;
+    }
+}
+.base-info-form{
+  width: calc(97% + 16px);
+}
+.ant-space-align-baseline{
+    display: grid !important;
+    grid-template-columns: 37% 60% 3% !important;
+    gap: 8px;
+}
+.anticon-minus-circle{
+  margin-left: 8px;
+}
+.ant-space-item:nth-child(2){
+    
+    display: grid !important;
+    grid-template-columns: 24.2% 24.2% 24.2% 24.2% !important;
+    gap: 8px;
+}
+}
+
+.ant-select-in-form-item{
+    width: 100% !important;
+}
+button[type=submit], .button{
+    background: consts.$base-color !important;
+    border: none !important;
+    padding: 8px 16px 8px 16px !important;
+    border-radius: 4px;
+    font-size: 1rem;
+    &:hover, &:focus{
+        background: transparent !important;
+        color: consts.$base-color;
+        border : 1px solid consts.$base-color !important;
+      font-weight: 600;
+    }
+}
+.ant-popover-buttons{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ant-btn-sm{
+  background: consts.$base-color !important;
+  border: none !important;
+  padding: 4px 8px 4px 8px !important;
+  border-radius: 2px;
+  display: inline-block;
+  span{
+    color: white;
+  }
+  &:hover{
+      background: transparent !important;
+      color: consts.$base-color !important;
+      border : 1px solid consts.$base-color !important;
+      span{
+        color: consts.$base-color !important;
+      }
+  }
+}
+
+
+///table
+.ant-pagination-item-active:hover, .ant-pagination-item-active, .ant-pagination-item:hover{
+    border-color: consts.$base-color !important;
+  }
+  .ant-pagination-item-active a{
+    color: consts.$base-color !important;
+  }
+  
+  .ant-pagination-item:hover a{
+    color: consts.$base-color !important;
+  }
+  .ant-pagination-prev:hover .ant-pagination-item-link, .ant-pagination-next:hover .ant-pagination-item-link{
+    border-color: consts.$base-color !important;
+    color: consts.$base-color !important;
+  }
+  .ant-table-content{
+    td, th{
+      font-size: 1rem;
+    }
+  }
+  .ant-form-item-label{
+    label{
+      font-size: 1rem !important;
+    }
+  }
+.ant-select-dropdown{
+    z-index: 98 !important;
+}
+.ant-form-item-control-input-content{
+  button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+  }
+}
+
+.revision-time-picker{
+  .ant-picker-range{
+    height: 40px !important;
+    border-radius: 4px;
+    width: max-content !important;
+  }
+
+}
+.picker-range{
+  .ant-picker-range{
+    height: 40px !important;
+    border-radius: 4px;
+  
+  }
+}

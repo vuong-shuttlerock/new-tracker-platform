@@ -1,0 +1,33 @@
+<svg width="192" height="192" viewBox="0 0 192 192" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M145.677 91.3808L111.841 77.044L63.8406 92.4789L56.4077 108.594L84.1832 126.492L145.556 96.92L145.677 91.3808Z" fill="#0059FF"/>
+<g style="mix-blend-mode:multiply">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M63.8406 92.4789L56.4077 108.594L113.162 89.9976L111.841 77.044L63.8406 92.4789Z" fill="#12908B"/>
+</g>
+<path style="mix-blend-mode:multiply" fill-rule="evenodd" clip-rule="evenodd" d="M113.162 89.9975L145.556 96.92L145.677 91.3808L111.841 77.044L113.162 89.9975Z" fill="url(#paint0_linear_19_2286)"/>
+<path style="mix-blend-mode:multiply" fill-rule="evenodd" clip-rule="evenodd" d="M84.2063 99.267L84.1832 126.492L56.4077 108.594L63.8406 92.4789L84.2063 99.267Z" fill="url(#paint1_linear_19_2286)"/>
+<path opacity="0.53" fill-rule="evenodd" clip-rule="evenodd" d="M145.556 96.92L145.677 91.3808L113.312 86.3595L81.3772 98.7924L84.1832 126.492L145.556 96.92Z" fill="#5CF4FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M56.4077 108.594L66.7032 108.51L84.1832 126.492L56.4077 108.594Z" fill="#5CF4FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M113.312 86.3595L111.841 77.044L145.677 91.3808L113.312 86.3595Z" fill="#5CF4FF"/>
+<path style="mix-blend-mode:screen" d="M45.6632 112.37C54.8394 140.034 84.7049 155.022 112.37 145.846C140.034 136.67 155.022 106.804 145.846 79.1396C136.67 51.4749 106.804 36.487 79.1396 45.6632C51.4749 54.8394 36.487 84.7049 45.6632 112.37Z" fill="url(#paint2_radial_19_2286)"/>
+<defs>
+<linearGradient id="paint0_linear_19_2286" x1="140.837" y1="81.2079" x2="114.85" y2="93.5534" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#9579A7"/>
+</linearGradient>
+<linearGradient id="paint1_linear_19_2286" x1="86.3007" y1="103.651" x2="60.002" y2="116.144" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#9579A7"/>
+</linearGradient>
+<radialGradient id="paint2_radial_19_2286" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(95.7983 95.7224) rotate(121.96) scale(52.7751)">
+<stop stop-color="#0036FF"/>
+<stop offset="0.09" stop-color="#002DD5"/>
+<stop offset="0.23" stop-color="#00219D"/>
+<stop offset="0.36" stop-color="#00176D"/>
+<stop offset="0.5" stop-color="#000E46"/>
+<stop offset="0.63" stop-color="#000827"/>
+<stop offset="0.76" stop-color="#000311"/>
+<stop offset="0.89" stop-color="#000004"/>
+<stop offset="1"/>
+</radialGradient>
+</defs>
+</svg>

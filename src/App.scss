@@ -1,0 +1,100 @@
+@use './style/login.scss';
+@use './style/antDesign.scss';
+@use './style/consts.scss' as consts;
+@import url('https://fonts.googleapis.com/css2?family=Goldman:wght@400;700&display=swap');
+
+
+:root{
+  --bg-color:#F1F1F1;
+  --primary-color:#40427B
+}
+body{
+  background-color: var(--bg-color) !important;
+  font-size: 1rem !important;
+}
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-float infinite 3s ease-in-out;
+  }
+}
+
+.App-header {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+}
+
+.App-link {
+  color: rgb(112, 76, 182);
+}
+
+@keyframes App-logo-float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(10px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/////////////////form
+.form-report-grid{
+  display: grid;
+  grid-template-columns: 0.75fr auto auto auto auto;
+  grid-auto-flow: dense;
+  grid-gap: 1rem;
+}
+
+.cards-visual-dashboard{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-gap: 1rem;
+  .card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+.history-log {
+  tbody tr, thead tr {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); // or whatever division you wanna do
+  }
+  
+}
+.history-log{
+  tbody {
+    height: 300px; // or whatever height
+    width: 100%;
+    overflow-y: auto;
+    display: block;
+  }
+}
+tr{
+  cursor: pointer !important;
+}
+.button{
+    padding: 8px 16px 8px 16px;
+    color: white;
+    border-radius: 4px;
+    transition: all 0.5s;
+
+}
+

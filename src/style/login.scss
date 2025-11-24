@@ -1,0 +1,71 @@
+$star : #61d3ff;
+$starNum: 600;
+@function pow($base, $exponent) {
+    $result: 1;
+    @for $_ from 1 through $exponent {
+      $result: $result * $base;
+    }
+    @return $result;
+  }
+@function randomNum($min, $max) {
+    $rand: random();    
+    $randomNum: $min + floor($rand * (($max - $min) + 1));
+    @return $randomNum;
+}
+
+///stars
+  @for $i from 1 through $starNum {
+    $size: #{randomNum(2, 6)}px;
+    $delay : #{randomNum(1, 20)}s;
+    $delayFly : #{randomNum(4, 30)}s;
+    .star:nth-child( #{$i}){
+       
+        top: #{randomNum(0, 100%)};
+        left: #{randomNum(0,100% )};
+        width: $size;
+        height: $size;
+        position: absolute;
+        border-radius: 50%;
+        background-color: $star;
+        animation: flicker 2s ease-in-out infinite alternate $delay, fly 40s linear infinite forwards $delayFly;
+    }
+  }
+///planet
+.planet{
+  animation: planet 360s linear infinite alternate;
+}
+
+///stone
+
+@for $u from 1 through 3{
+  $delay : #{randomNum(2, 20)}s;
+  .stone:nth-child(#{$u}){
+    animation: fly 16s linear infinite alternate ;
+  }
+}
+@keyframes flicker {
+  0%{
+    box-shadow: 0px 0px 0px 0px hsl(197, 95%, 84%);
+  }
+  100% {
+    box-shadow: 1px 1px 2px 2px hsl(197, 95%, 84%);
+   
+  }
+}
+@keyframes fly {
+  0%{
+    transform: translate(0, 200px);
+  }
+  100% {
+    transform: translate(0, -20px);
+  }
+}
+
+@keyframes planet{
+  0%{
+    transform: rotate(0);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
